@@ -1,0 +1,30 @@
+.score{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 30px;
+    color: darkblue;
+}
+.score-table{
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.score-table th{
+    background: #2c3e50;
+    color: white;
+    padding: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.score-table td{
+    color: #2c3e50;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+.score-table tr:hover{
+    background-color: aquamarine;
+}
